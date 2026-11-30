@@ -80,6 +80,41 @@
         },
         "image_FPN8Cd": {
           "type": "image",
+          "name": "26th December - Boxing Day",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Henleys-Desktop_2c1ad8e6-039c-4ba5-8cc0-26b82f097953.jpg",
+            "mobile_image": "shopify://shop_images/Henleys-Mobile_c84cb0b1-5909-4a60-9e63-c51f16005d1b.jpg",
+            "enable_parallax": false,
+            "title": "",
+            "text": "",
+            "subtitle": "",
+            "btn": "2",
+            "btn_text": "shop now",
+            "link": "shopify://collections/clearance",
+            "position": "left",
+            "align": "left",
+            "show_video": false,
+            "video_style": "1",
+            "video_id": "video_youtube",
+            "video_link": "_9VUPq3SxOc",
+            "video_mp4_link": "",
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        },
+        "image_cRc8LX": {
+          "type": "image",
           "name": "18th December - Sale",
           "disabled": true,
           "settings": {
@@ -151,6 +186,7 @@
       "block_order": [
         "image_fTqnJE",
         "image_FPN8Cd",
+        "image_cRc8LX",
         "image_EnAgcR"
       ],
       "name": "Full Width Banner",
