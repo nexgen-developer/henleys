@@ -46,7 +46,6 @@
         "image_fTqnJE": {
           "type": "image",
           "name": "AW26 Base",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/SCROLLER_-_Desktop_d68396d9-315c-4d95-a70f-ceda2877a3ad.jpg",
             "mobile_image": "shopify://shop_images/SCROLLER_-_Mobile_3c7526ce-69ff-4570-af05-786c08912824.jpg",
@@ -186,6 +185,7 @@
         "image_cRc8LX": {
           "type": "image",
           "name": "22nd December - Sale",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Henleys-Desktop_dd43a900-363e-46fa-8a67-a017f1908f52.jpg",
             "mobile_image": "shopify://shop_images/Henleys-Mobile_d12171e4-2180-4309-a78a-6f3ef6c8015e.jpg",
@@ -220,6 +220,7 @@
         "image_CKJR8d": {
           "type": "image",
           "name": "18th December - Last Order Sale",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Henleys-Desktop_ac73ac4f-b9e1-45db-975d-a33fa22e35cd.jpg",
             "mobile_image": "shopify://shop_images/Henleys-Mobile_8a84e329-43e6-4332-b1d8-db21c5999259.jpg",
