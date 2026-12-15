@@ -186,7 +186,6 @@
         "image_cRc8LX": {
           "type": "image",
           "name": "22nd December - Sale",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Henleys-Desktop_dd43a900-363e-46fa-8a67-a017f1908f52.jpg",
             "mobile_image": "shopify://shop_images/Henleys-Mobile_d12171e4-2180-4309-a78a-6f3ef6c8015e.jpg",
