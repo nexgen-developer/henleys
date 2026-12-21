@@ -1725,7 +1725,7 @@
           "cart_count_color": "#ffffff",
           "show_custom_link": false,
           "custom_link_text": "",
-          "custom_link_url": "shopify://pages/delivery",
+          "custom_link_url": "",
           "currency_style": "1"
         }
       },
