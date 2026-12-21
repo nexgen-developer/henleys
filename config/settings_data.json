@@ -1718,14 +1718,14 @@
           "hot_label_color": "#ffffff",
           "show_announcement_bar": true,
           "speed": 400,
-          "announcement_bar_text": "EXTENDED RETURNS BUY NOW RETURN JANUARY",
-          "announcement_bar_text2": "EXTENDED RETURNS BUY NOW RETURN JANUARY",
-          "announcement_bar_text3": "EXTENDED RETURNS BUY NOW RETURN JANUARY",
+          "announcement_bar_text": "FREE STANDARD DELIVERY ON ORDERS OVER £40",
+          "announcement_bar_text2": "FREE STANDARD DELIVERY ON ORDERS OVER £40",
+          "announcement_bar_text3": "FREE STANDARD DELIVERY ON ORDERS OVER £40",
           "cart_count_background": "#bc1b3b",
           "cart_count_color": "#ffffff",
           "show_custom_link": false,
           "custom_link_text": "",
-          "custom_link_url": "",
+          "custom_link_url": "shopify://pages/delivery",
           "currency_style": "1"
         }
       },
